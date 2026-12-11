@@ -4,6 +4,10 @@ icon: star-sharp
 
 # Вкладка "Community Leader"
 
+{% hint style="info" %}
+Вкладка доступна только на тарифе Premium.
+{% endhint %}
+
 <figure><img src="../.gitbook/assets/image (6).png" alt=""><figcaption></figcaption></figure>
 
 ### Страница «Community Leader»
