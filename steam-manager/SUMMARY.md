@@ -21,6 +21,7 @@
 
 ## Обновления
 
+* [V 1.3.8](obnovleniya/v-1.3.8.md)
 * [V 1.3.6](obnovleniya/v-1.3.6.md)
 * [V 1.3.5](obnovleniya/v-1.3.5.md)
 * [V 1.3.4](obnovleniya/v-1.3.4.md)
